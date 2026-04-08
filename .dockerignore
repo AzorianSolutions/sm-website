@@ -1,0 +1,8 @@
+*~
+.dockerignore
+.gitignore
+.idea
+**/node_modules
+.git
+.github
+___*
